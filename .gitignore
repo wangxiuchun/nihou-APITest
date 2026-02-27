@@ -1,0 +1,20 @@
+# Python 缓存
+__pycache__/
+*.pyc
+
+# 虚拟环境
+venv/
+env/
+.env
+
+# 测试报告
+allure-results/
+allure-report/
+*.log
+
+# IDE 配置
+.vscode/
+.idea/
+
+# 其他
+.DS_Store

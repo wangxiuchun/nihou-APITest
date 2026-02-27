@@ -1,0 +1,10 @@
+# 一个简单的GET请求测试数据
+test_get:
+  name: "测试GET请求"
+  method: GET
+  url: "https://httpbin.org/get"
+  params:
+    foo: bar
+    hello: world
+  expected_status: 200
+  expected_key: "foo" # 预期返回的json中包含该字段

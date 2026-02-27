@@ -1,0 +1,6 @@
+# 不指定版本号则下载最新的
+
+pytest==7.4.0
+allure-pytest==2.13.2
+pyyaml==6.0
+requests==2.31.0
